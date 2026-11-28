@@ -1,6 +1,6 @@
 # robot-binaries
 
-Dépôt privé de l'organisation MJCClaix pour partager les gros fichiers nécessaires à certains projets du club,
+Dépôt de l'organisation MJCClaix pour partager les gros fichiers nécessaires à certains projets du club,
 sans les mettre dans le code source : binaires compilés maison, bases de données, datasets, etc.
 
 ## Contenu
@@ -12,7 +12,7 @@ Les fichiers sont publiés dans les **releases** du dépôt. Chaque release indi
 
 ## Installation (softcam-windows)
 
-1. Télécharger le wheel depuis la release (dépôt privé : il faut un compte autorisé).
+1. Télécharger le wheel depuis la release.
 2. Installer dans l'environnement du projet :
    `uv pip install softcam_windows-0.1.0-cp314-cp314-win_amd64.whl`
 3. Une fois par PC, en administrateur, lancer le script inclus dans le wheel :
